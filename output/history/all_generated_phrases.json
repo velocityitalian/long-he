@@ -59923,7 +59923,399 @@
       "transliteration": "Natata makom gam leshtika sheli.",
       "category": "Gratitude",
       "generated_at": "2026-11-27T17:40:52.788028"
+    },
+    {
+      "english": "I forgive, but I protect my heart.",
+      "hebrew": "אני סולח, אבל אני שומר על הלב שלי.",
+      "transliteration": "ani SO-leich, aval ani SHO-mer al Ha-lev SHE-li",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Let’s reset, not replay the fight.",
+      "hebrew": "בואי נתחיל מחדש, לא נריץ את הריב שוב.",
+      "transliteration": "bo-Í nETH-hal ME-CHádsh, lo ne-rit et Ha-rív shuv",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I’m not ready to talk yet.",
+      "hebrew": "אני עוד לא מוכן לדבר.",
+      "transliteration": "ani OD lo mókhan le-da-ber",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I forgive privately, in my own time.",
+      "hebrew": "אני מסלח בשקט, בזמן שלי.",
+      "transliteration": "ani MES-LA-CH ba-SHE-ket, biz-man SHE-li",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "My anger can soften, even today.",
+      "hebrew": "גם הכעס שלי יכול להתרכך, אפילו היום.",
+      "transliteration": "gam Ha-KA-as she-li ya-chol le-hiT-RA-khékh, afí-lu Ha-YOM",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I choose repair over perfect words.",
+      "hebrew": "אני בוחר בתיקון, לא במילים מושלמות.",
+      "transliteration": "ani bo-CHER ba-ti-KUN, lo bi-MÍ-lim moush-LE-MÓ-t",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I say סליחה, then I breathe.",
+      "hebrew": "אני אומר סליחה, ואז אני נושם.",
+      "transliteration": "ani O-MER si-LI-CHÁ, A-Z er ani NO-shém",
+      "category": "Forgiveness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Thanks, I got it working!",
+      "hebrew": "תודה, הצלחתי לגרום לזה לעבוד!",
+      "transliteration": "todah, hitzlachti ligroM laze laAVOD!",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Success feels close, I’m ready.",
+      "hebrew": "ההצלחה קרובה, אני מוכן.",
+      "transliteration": "haHATZLACHA KRUVA, ani MUKHAN",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I’m learning fast, and improving.",
+      "hebrew": "אני לומד מהר ומשתפר.",
+      "transliteration": "ani LOMED meher uMISTAPER",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "One bold try, and I win.",
+      "hebrew": "ניסיון נועז אחד, ואני מנצח.",
+      "transliteration": "nisayon NOEZ echad, veAni menatzeach",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Today I choose smart effort.",
+      "hebrew": "היום אני בוחר מאמץ חכם.",
+      "transliteration": "hayom ani voCHER MAAMAT chakam",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I keep going, even when it’s messy.",
+      "hebrew": "אני ממשיך גם כשהכול מבולגן.",
+      "transliteration": "ani MMechSICH gam kshehakol MEVULGAN",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I ask, I do, then I adjust.",
+      "hebrew": "אני שואל, עושה, ואז מתקן.",
+      "transliteration": "ani SHOEL, ose, oZ az meTAKEN",
+      "category": "Success",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I open the curtains, good morning.",
+      "hebrew": "אני פותח את הווילונות, בוקר טוב.",
+      "transliteration": "Ani POteach et ha-viLOnot, BEKer TOV.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I make my bed, then fresh air.",
+      "hebrew": "אני מסדר את המיטה, ואז אוויר צח.",
+      "transliteration": "Ani MISder et ha-MIta, VE-az O-vir ZACH.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I fill my mug, then sit down.",
+      "hebrew": "אני ממלא את הכוס שלי, ואז יושב.",
+      "transliteration": "Ani memALa et ha-KOS sheli, VE-az YO-shev.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I check messages only once, briefly.",
+      "hebrew": "אני בודק הודעות פעם אחת, בקצרה.",
+      "transliteration": "Ani BOdek HOdA-ot pa'am ACHAT, bek-tse-RA.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I wear my watch, start on time.",
+      "hebrew": "אני עונד את השעון, כדי להיות בזמן.",
+      "transliteration": "Ani ONed et ha-SHA-on, KDEI le-hiYOT BIZ-man.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I grab keys and wallet, no panic.",
+      "hebrew": "אני לוקח מפתחות וארנק, בלי לחץ.",
+      "transliteration": "Ani LO-keach MEf-ta-chot va-AR-nak, Bli LACHATS.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I take the stairs, one floor at a time.",
+      "hebrew": "אני עולה במדרגות, קומה אחר קומה.",
+      "transliteration": "Ani O-LEH be-MID-regot, KOma A-CHAR KOma.",
+      "category": "Daily Routine",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I feel tight in my hips,",
+      "hebrew": "אני מרגיש תפוס בירכיים האחוריות,",
+      "transliteration": "Ani MERGISH TESU B'YERCHAIM ha-achoriyot,",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Give me a slower pace, please.",
+      "hebrew": "תן לי קצב יותר איטי, בבקשה.",
+      "transliteration": "Ten LI KE-CaV Yoter ITI, BEvakasha.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Coach, my form feels off today.",
+      "hebrew": "מאמן, הצורה שלי מרגישה לא נכונה היום.",
+      "transliteration": "Ma'amen, haTZURa SHeli MERGISHa lo nekhonah hayom.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I need to practice my breathing rhythm.",
+      "hebrew": "אני צריך לתרגל את קצב הנשימות.",
+      "transliteration": "Ani TZaRICH LETHaRGaL et KE-Cav haNeShimot.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "How many reps should I do?",
+      "hebrew": "כמה חזרות לעשות?",
+      "transliteration": "KAMaH CHaZROT la'ASO?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "My heart rate is too high, stop.",
+      "hebrew": "דופק גבוה מדי, לעצור רגע.",
+      "transliteration": "Dofeq Gaboa mIDy, LE-estor REGa.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Rest time, then back on the rower.",
+      "hebrew": "מנוחה, ואז חוזרים לחתירה במכונה.",
+      "transliteration": "Me-nuCHa, ve-ACH KHOZrim laCHATeRA b'MaCHona.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I get it, but not for me.",
+      "hebrew": "אני מבין, אבל זה לא בשבילי.",
+      "transliteration": "ani MAVIN, aval ze lo BISHVILI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "That’s tempting, though I’m not sure.",
+      "hebrew": "זה מפתה, אבל אני לא בטוח.",
+      "transliteration": "ze MAPEH, aval ani lo BATUACH.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I agree, especially with your point.",
+      "hebrew": "אני מסכים, במיוחד עם הנקודה שלך.",
+      "transliteration": "ani MASCHIM, beECHADIM et haNEKUDA shelcha.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Let’s try it, but slowly.",
+      "hebrew": "בוא ננסה, אבל לאט.",
+      "transliteration": "bo naNISA, aval AT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I’m with you, let’s move forward.",
+      "hebrew": "אני איתך, בוא נתקדם.",
+      "transliteration": "ani ITACH, bo nitKADM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I hear you, yet I disagree.",
+      "hebrew": "אני שומע אותך, אבל אני לא מסכים.",
+      "transliteration": "ani SHOMEA otcha, aval ani lo MASCHIM.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Not really, I think differently.",
+      "hebrew": "לא ממש, אני חושב אחרת.",
+      "transliteration": "lo MEAMASH, ani CHOSEV ACHERET.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I can wait, we’re okay.",
+      "hebrew": "אני יכולה לחכות, הכול בסדר.",
+      "transliteration": "Ani YecHOLA leHAKHOT, HaKOL BESIDER.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Pause, breathe, let your body settle.",
+      "hebrew": "תעצור רגע, תנשום, ותן לגוף להירגע.",
+      "transliteration": "Te'ESTOR rega, TenSHOM, veTEN laGUF lehIRAGEA.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "We’ll handle delays without tension.",
+      "hebrew": "נטפל בעיכובים בלי להילחץ.",
+      "transliteration": "NaTAPEL beI KUVIM beli lehILATZ",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Take it slow, I’m with you.",
+      "hebrew": "קח את זה לאט, אני איתך.",
+      "transliteration": "KAKH et ze laT, Ani ITAKH.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I’ll stay calm while you think.",
+      "hebrew": "אני אשמור על רוגע בזמן שאתה חושב.",
+      "transliteration": "Ani ESHMOR al REGa b’MAN sheATA KHOSHEV.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "No rushing, just steady progress.",
+      "hebrew": "בלי למהר, רק התקדמות יציבה.",
+      "transliteration": "BeLI leMAHER, rak HITKADmut YETZIVA.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Let the right timing find us.",
+      "hebrew": "התזמון הנכון ימצא אותנו.",
+      "transliteration": "HaTZE MUN HaNACHON YIMTZA OTI.",
+      "category": "Patience",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Hold tension lightly, then release.",
+      "hebrew": "תחזיק מתיחות בעדינות, ואז תשחרר.",
+      "transliteration": "techזik metichut beEDinút, ve'az teshachrer.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Let effort meet ease.",
+      "hebrew": "תן למאמץ לפגוש קלות.",
+      "transliteration": "ten laMA'matz lifgosh kelút.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Choose both, not either.",
+      "hebrew": "תבחר בשניהם, לא רק באחד.",
+      "transliteration": "tivchar bishnéhem, lo rak beEchad.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Balance strength with softness.",
+      "hebrew": "איזן בין כוח לרכות.",
+      "transliteration": "e'zan bein ko'ach leRachút.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Make room for a slower moment.",
+      "hebrew": "תן מקום לרגע איטי יותר.",
+      "transliteration": "ten mekom leRéga iTTi yoter.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Check your posture, breathe evenly.",
+      "hebrew": "בדוק את היציבה, תנשום באופן שווה.",
+      "transliteration": "beDOK et haITzivá, tinshém beOfen shavé.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Aim for steady, not perfect.",
+      "hebrew": "כוון לקצב יציב, לא לשלמות.",
+      "transliteration": "kavoon lekEtsav yaTziv, lo leshleimut.",
+      "category": "Balance",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Thanks for being my safe place",
+      "hebrew": "תודה שאת המקום הבטוח שלי,",
+      "transliteration": "TOD-ah she-At ha-MAQOM ha-BA-tuCH SHE-LI,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "You ask the right questions",
+      "hebrew": "את שואלת את השאלות הנכונות,",
+      "transliteration": "at SHOE-EL-et et ha-SHE-EL-ot ha-ne-KHO-NOT,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "Let’s handle life, together",
+      "hebrew": "בואי נסתדר עם החיים, ביחד,",
+      "transliteration": "bo-i ne-sad-R ud im ha-CHAI-im, bi-YAH-d,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "You keep my feet on the ground",
+      "hebrew": "את תמיד מחזירה אותי לקרקע,",
+      "transliteration": "at TA-mid ma-CHZI-RA O-ti le-KAR-ka,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I feel lighter after we talk",
+      "hebrew": "אני מרגישה יותר קלה אחרי שאנחנו מדברות,",
+      "transliteration": "aNI ME-RGA- SHA yo-ter KEH-a a-charei she-anach-nu ME-dab-rot,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "We’re friends, through thick and thin",
+      "hebrew": "אנחנו חברות, גם כשקשה,",
+      "transliteration": "aNA-CHNU CHa-ver-ot, gam she-KASH-e,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "You make small things feel special",
+      "hebrew": "את גורמת לדברים קטנים להרגיש מיוחדים,",
+      "transliteration": "at go-RE-Met la-DVAR-im K-Ta-nim le-HE-RE-shi m yu-CHa-dim,",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T16:24:55.825445"
     }
   ],
-  "last_updated": "2026-11-27T17:40:52.788028"
+  "last_updated": "2026-11-28T16:24:55.825445"
 }
