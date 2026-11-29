@@ -60315,7 +60315,399 @@
       "transliteration": "at go-RE-Met la-DVAR-im K-Ta-nim le-HE-RE-shi m yu-CHa-dim,",
       "category": "Friendship",
       "generated_at": "2026-11-28T16:24:55.825445"
+    },
+    {
+      "english": "I feel overwhelmed, but I’m trying.",
+      "hebrew": "אני מוצף, אבל אני מנסה.",
+      "transliteration": "ani MUTFaf, aval ani MEsHa.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "My mood is heavy today.",
+      "hebrew": "המצב רוח שלי כבד היום.",
+      "transliteration": "haMatsav ruach sheli KAVED hayom.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’m excited for what’s next.",
+      "hebrew": "אני מתרגש לקראת מה שבא.",
+      "transliteration": "ani miTAR GESH likRAT mah sheBA.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "That compliment warmed my heart.",
+      "hebrew": "המחמאה הזאת חיממה לי את הלב.",
+      "transliteration": "haMEChaa haZot chiMMEma li et haLEV.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I feel stuck in my head.",
+      "hebrew": "אני מרגיש תקוע בראש.",
+      "transliteration": "ani MERGISH TAkuA bEROSh.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’m afraid of disappointing you.",
+      "hebrew": "אני מפחד לאכזב אותך.",
+      "transliteration": "ani mifCHAD leAkhzev Otkha.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I can’t stop worrying tonight.",
+      "hebrew": "אני לא מצליח להפסיק לדאוג הלילה.",
+      "transliteration": "ani lo matZLiACH leHafsik leDAog haLAYla.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Choose gratitude before you check your phone.",
+      "hebrew": "בחרו הכרת תודה לפני שבודקים את הטלפון.",
+      "transliteration": "VAH-ru HAK-рет TOW-DA BE-REI SHE-BŌH-им את ha-TEH-le-FŌN.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Let joy be your quiet refuge.",
+      "hebrew": "תנו לאושר להיות לכם מקלט שקט.",
+      "transliteration": "TENU LE-O-SHER LE-HIY-ŌT L’KHEM MEH-KLAT SHEH-KAT.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "A warm tea counts as happiness.",
+      "hebrew": "כוס תה חם היא אושר קטן.",
+      "transliteration": "KŌS TÉH KHAM HI A-O-SHER KATÁN.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Say yes to what feels light.",
+      "hebrew": "תגידו כן למה שמרגיש קליל.",
+      "transliteration": "TƏ-GHEE-DO YESH L’MA SHE-MER-GEESH KLEEL.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Notice kindness, then pass it on.",
+      "hebrew": "שימו לב לחסד, ואז העבירו הלאה.",
+      "transliteration": "SHI-MU LÉV L’CHEH-SEד, A-ZA HEH-AV-ree-DO HA-LÁ.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Turn the music up, breathe.",
+      "hebrew": "תנו למוזיקה לעלות, תנשמו.",
+      "transliteration": "TENU LA-MU-ZEE-KA LA-AH-LOT, TEN-SHE-MU.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Pause, then forgive yourself gently.",
+      "hebrew": "עצרו, ואז סלחו לעצמכם בעדינות.",
+      "transliteration": "EE-TSE-RU, A-ZA SEH-LHU L’ATZ-ME-KHEM B’Á-DEE-NU-T.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Who’s coming for dinner tonight?",
+      "hebrew": "מי מגיע לארוחת ערב הערב?",
+      "transliteration": "Mi MExiа Le'ARUCHat EREV Ha'ERV",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’m making tea for everyone at home.",
+      "hebrew": "אני מכין תה לכולם בבית.",
+      "transliteration": "Ani MeCHin TEH LeCHULam Ba'IT",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Let’s fold the laundry together, please.",
+      "hebrew": "בוא נשתף פעולה, לקפל את הכביסה ביחד.",
+      "transliteration": "Bo PAsh BetYa, LEKafel Et Ha'KaVIsA BeYachED",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "My family is gathering around the table.",
+      "hebrew": "המשפחה שלי מתאספת סביב השולחן.",
+      "transliteration": "HaMiShPaChA Sheli MeTaSefet SIVIV HaSHULchan",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "We need more batteries for the remote.",
+      "hebrew": "חסרות לנו סוללות לשלט.",
+      "transliteration": "ChaSReT LaNu SoLLAIM LaSHELT",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’ll bring dessert after dinner.",
+      "hebrew": "אני אביא קינוח אחרי הארוחה.",
+      "transliteration": "Ani aVIA KiNOCH AChAr HaAReUCHa",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "The kids’ room is a little messy.",
+      "hebrew": "החדר של הילדים קצת מבולגן.",
+      "transliteration": "HaCHedER Shel HaYeladim KtS T MEvuLGaN",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Name the truth, then act gently.",
+      "hebrew": "תן שם לאמת, ואז תפעל בעדינות.",
+      "transliteration": "TEN SHEM la-EMET, VE-az tIPAEL beEDINut.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Wisdom starts by noticing patterns early.",
+      "hebrew": "חוכמה מתחילה כששמים לב לדפוסים מוקדם.",
+      "transliteration": "CHOCHMA MITCHILA keSHESIMIM לב la-DFUSIM MUKDAM.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Don’t argue, ask what you’re missing.",
+      "hebrew": "אל תתווכח, שאל מה חסר לך.",
+      "transliteration": "AL teVAKEACH, SHE'OL MA CHASER LECHA.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Choose actions that you can defend.",
+      "hebrew": "בחר במעשים שתוכל לעמוד מאחוריהם.",
+      "transliteration": "BCHER ba-MAASIM SHE-TUCHAL laAMOD meACHAREHEM.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Protect your focus like it matters.",
+      "hebrew": "שמור על הפוקוס שלך, זה באמת חשוב.",
+      "transliteration": "SHMOR al ha-FOKUS shelcha, ZE amaTICHOV.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Make room for feedback, it helps.",
+      "hebrew": "תן מקום למשוב, הוא באמת עוזר.",
+      "transliteration": "TEN MOKOM le-MISHOV, HU amaT EOZER.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "A calm mind saves your future.",
+      "hebrew": "ראש שקט שומר על העתיד שלך.",
+      "transliteration": "ROSH SHEKET SHOMER al ha-ATIYD shelcha.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Is it muggy inside too?",
+      "hebrew": "האם גם בתוך הבית חם ולח?",
+      "transliteration": "ha'im gam b'toch ha-bayit cham va-lach?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I think the rain held off.",
+      "hebrew": "נראה לי שהגשם התאפק בינתיים.",
+      "transliteration": "nir'eh li she-ha-geshem hit'apeq bi-ventayim.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "The sun keeps peeking through.",
+      "hebrew": "השמש כל הזמן מציצה בין העננים.",
+      "transliteration": "ha-shemesh kol zman mitzitzah bein ha-ananim.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Do you smell smoke anywhere?",
+      "hebrew": "אתה מריח עשן איפשהו?",
+      "transliteration": "atah reiach ashan eifsho?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "My hair is going to frizz.",
+      "hebrew": "השיער שלי בטוח יתנפח מהלחות.",
+      "transliteration": "ha-se'ar sheli batuch yitnafach me-ha-lachut.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "It feels colder in the shade.",
+      "hebrew": "בצל מרגיש לי יותר קר.",
+      "transliteration": "betsel margish li yoter kar.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Should we carry sunglasses today?",
+      "hebrew": "כדאי לקחת משקפי שמש היום?",
+      "transliteration": "k'dai la-kachat miskafey shemesh hayom?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’d like to make a wire transfer",
+      "hebrew": "אני רוצה לעשות העברה בנקאית בחו\"ל",
+      "transliteration": "Ani ROTza laASOT hEERBA benka'it B'CHUL",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "How long does an international transfer take?",
+      "hebrew": "כמה זמן לוקחת העברה בינלאומית",
+      "transliteration": "KAMa ZMAN loKECHet ha'ERBA beENle'UMIT",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Do you accept cash deposits at this branch?",
+      "hebrew": "אפשר להפקיד מזומן בסניף הזה",
+      "transliteration": "EFSher leHAFKID meZOman beSNIIF haZEH",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Can I transfer money to another bank account?",
+      "hebrew": "אפשר להעביר כסף לחשבון בנק אחר",
+      "transliteration": "EFSher leHA'AVIR KEfS leCHESBON bank aCHER",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I need to update my phone number",
+      "hebrew": "אני צריך לעדכן את מספר הטלפון שלי",
+      "transliteration": "Ani Tzarich le'ADKEN et MISpar haTELefon SHEli",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "My transfer is pending, what does it mean?",
+      "hebrew": "ההעברה שלי ממתינה, מה זה אומר",
+      "transliteration": "ha'Ha'ERBA sheli memaTINa, ma ze oMER",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Please help me change my PIN",
+      "hebrew": "אפשר לעזור לי לשנות את קוד ה-PIN",
+      "transliteration": "EFSher le'AZER li leSHANOT et KOD ha-PIN",
+      "category": "Banking & Money",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I can sound confident, even softly",
+      "hebrew": "אני יכול להישמע בטוח גם בקול שקט",
+      "transliteration": "Ani yechol lehisheira Betoach gam beKOL SHAKET",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I breathe, then I answer",
+      "hebrew": "אני נושם, ואז עונה",
+      "transliteration": "Ani NO-shem, VEaz ONE",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "My hesitation is just part of me",
+      "hebrew": "היסוס הוא רק חלק ממני",
+      "transliteration": "HeISUS hu rak CHELEK miNII",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I ask, and I really mean it",
+      "hebrew": "אני שואל, ומתכוון באמת",
+      "transliteration": "Ani SHOEEL, uMEtKAVEN beEMET",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I slow my thoughts, not my speech",
+      "hebrew": "אני מאט את המחשבות, לא את הדיבור",
+      "transliteration": "Ani MAAT et haMACHSHAVOT, lo et haDIBUR",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I choose one word and keep going",
+      "hebrew": "אני בוחר מילה אחת וממשיך",
+      "transliteration": "Ani VOCHER MIla ECHAT uMECHIRCH",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I try, even if it's imperfect",
+      "hebrew": "אני מנסה, גם אם זה לא מושלם",
+      "transliteration": "Ani MEtsE, GAM im ze lo MOShlem",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’ll text you in a minute.",
+      "hebrew": "אני אשלח לך הודעה בעוד דקה.",
+      "transliteration": "Ani ashlach lecha HODAA b'OD dekah.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Are you busy right now, please?",
+      "hebrew": "אתה תפוס עכשיו, בבקשה?",
+      "transliteration": "Atah tafus AKHSHAV, BIVAKASHA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Can you call me after work?",
+      "hebrew": "אפשר שתתקשר אליי אחרי העבודה?",
+      "transliteration": "EFSHAR sheteetKASher ELAI aCHAREI haAVODA?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "The line is bad, I’ll call later.",
+      "hebrew": "השיחה לא נקלטת, אתקשר אחר כך.",
+      "transliteration": "haSHICHA lo nikL'E, atKASher aCHAR KAKH.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I can’t talk, but I can text.",
+      "hebrew": "אני לא יכול לדבר, אבל אני אענה בהודעה.",
+      "transliteration": "Ani lo YAKHOL leDABER, aval ani a'aneh behODAA.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Call me when you’re on your way.",
+      "hebrew": "תתקשר אליי כשאתה בדרך.",
+      "transliteration": "teetKASher ELAI kshe'ata BA'DEREKH.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "I’ll call you back in five minutes.",
+      "hebrew": "אני אתקשר אליך בחזרה בעוד חמש דקות.",
+      "transliteration": "Ani atKASher ELAI BHazara b'OD CHAMESh DAKOT.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-11-29T16:31:11.241655"
     }
   ],
-  "last_updated": "2026-11-28T16:24:55.825445"
+  "last_updated": "2026-11-29T16:31:11.241655"
 }
