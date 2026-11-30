@@ -60707,7 +60707,399 @@
       "transliteration": "Ani atKASher ELAI BHazara b'OD CHAMESh DAKOT.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-11-29T16:31:11.241655"
+    },
+    {
+      "english": "Say what you mean, quietly.",
+      "hebrew": "תגיד מה שאתה מתכוון, בשקט.",
+      "transliteration": "TAGID ma she ata MEKAVEN, beSHAKET.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Take a hard step, now.",
+      "hebrew": "עשה צעד קשה עכשיו, בלי לדחות.",
+      "transliteration": "ASEH CEED KA-SHEH E-XSHAV, bLI leDACHOT.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Let rejection teach you, not stop you.",
+      "hebrew": "תן לדחייה ללמד אותך, לא לעצור אותך.",
+      "transliteration": "TEN leDHIYAH leLAMD otKHA, lo leE-TSOR otKHA.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Break the silence, for your safety.",
+      "hebrew": "שבור את השתיקה, למען הבטיחות שלך.",
+      "transliteration": "SHBOR et haSHE-TI-CA, lmaan ha-BE- TI-CHUT SHEL-kha.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Apologize to yourself, then proceed.",
+      "hebrew": "תסלח לעצמך, ואז תמשיך.",
+      "transliteration": "TESALeCH leATzmekha, VE-AZ taMHUSH.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Hold the door, even if anxious.",
+      "hebrew": "תחזיק את הדלת, גם כשאתה נלחץ.",
+      "transliteration": "TEKH-ZIK et ha-DE-LET, GAM sheA-TA ne-LACHETS.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Ask one honest question in the meeting.",
+      "hebrew": "תשאל שאלה אחת אמיתית בישיבה.",
+      "transliteration": "TESHA-EL SHA-EL-a ECHAT eMEETIT bi-YESHIV-ah.",
+      "category": "Courage",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "This is my kind of chaos.",
+      "hebrew": "זה הסוג שלי של כאוס.",
+      "transliteration": "ze ha-soeg sheli shel KE-ous",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’m just saying, don’t overdo it.",
+      "hebrew": "אני רק אומר, לא צריך להגזים.",
+      "transliteration": "ani rak O-mer, lo tsarikh lehag-ZIM",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Bro, chill, it’s not that deep.",
+      "hebrew": "אחי, תירגע, זה לא כזה עמוק.",
+      "transliteration": "achi, TIR-geh, ze lo ka-ze E-mok",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "That was lowkey impressive, honestly.",
+      "hebrew": "זה היה ממש בהד תחתי, בכנות.",
+      "transliteration": "ze haya mameish ba-DA ta-CHTI, be-KHEN-ut",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Come on, give me the real version.",
+      "hebrew": "יאללה, תן לי את הגרסה האמיתית.",
+      "transliteration": "ya-LA, ten li et ha-GE-re-sa ha-a-MI-tit",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’m done, my patience is finished.",
+      "hebrew": "אני גמור, אין לי כבר סבלנות.",
+      "transliteration": "ani GA-mor, ein li kvar SAV-lan-ut",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Why are you acting like that?",
+      "hebrew": "למה אתה עושה פרצוף כזה?",
+      "transliteration": "la-ma a-ta ose FE-rt-suf ka-ze",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Where do I buy tickets nearby?",
+      "hebrew": "איפה קונים כרטיסים קרוב פה?",
+      "transliteration": "EIFO KONEEM KARTISIM KAROV PO",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "How do I reach the airport terminal?",
+      "hebrew": "איך מגיעים למסוף שדה התעופה?",
+      "transliteration": "EIK MEGIIMIM LEMASOF SHדה HATEUFAH",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Which exit leads to the highway?",
+      "hebrew": "איזה יציאה מובילה לכביש הראשי?",
+      "transliteration": "EIZEH YETSI A MOVILA LEXVISH HARASHI",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Can I get to the beach from here?",
+      "hebrew": "אפשר להגיע מהאזור הזה לחוף הים?",
+      "transliteration": "EFSHAR LEHGI A MEHAZOR HAZE LAXOF HAYAM",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Is there a bridge nearby to cross?",
+      "hebrew": "יש גשר קרוב שאפשר לחצות?",
+      "transliteration": "YESH GESHAR KAROV SHEEFSHAR LEKHOTS",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "How do I get to the nearest library?",
+      "hebrew": "איך מגיעים לספרייה הקרובה ביותר?",
+      "transliteration": "EIK MEGIIMIM LSEFERIYA HAKE ROVA BEYOTER",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "What bus line stops right there?",
+      "hebrew": "איזו קו אוטובוס עוצר ליד זה?",
+      "transliteration": "EIZU KAVE OTOVUS OTSER LAYAD ZE",
+      "category": "Asking for Directions",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I feel joy in my chest",
+      "hebrew": "יש לי שמחה בחזה",
+      "transliteration": "Yesh li SIMHÁ be-CHÉZ",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "My spirit feels light and bright",
+      "hebrew": "הרוח שלי קלה ובהירה",
+      "transliteration": "HaRU'AH sheli KALÁ u-VEHÍRA",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Joy hits me, then I breathe",
+      "hebrew": "השמחה פוגעת בי, ואז אני נושם",
+      "transliteration": "HaSIMHÁ foge'át baY, ve-ÁZ ani NÓSHem",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I want to share this joy",
+      "hebrew": "בא לי לחלוק את השמחה הזאת",
+      "transliteration": "Ba LI le-HALÓK et ha-SIMHÁ ha-ZOT",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "My shoulders drop, joy stays",
+      "hebrew": "הכתפיים נרגעות, והשמחה נשארת",
+      "transliteration": "ha-KAftáyim nErGOt, ve-ha-SIMHÁ nisHÁret",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’m smiling at my own thoughts",
+      "hebrew": "אני מחייך למחשבות שלי",
+      "transliteration": "Ani meCHAYÉKH le-MACHSHAVÓT sheli",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Even small kindness makes me glow",
+      "hebrew": "אפילו חסד קטן מאיר לי",
+      "transliteration": "afÍlu CHÉ-sed KATÁN ma'ÍR li",
+      "category": "Joy",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Slow down, I care about your feelings",
+      "hebrew": "תאט, אני באמת דואג",
+      "transliteration": "ta-AT, ani ba-EMET DO-eget la-REG-ASHOT shel-cha",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "That was thoughtful, thank you for noticing",
+      "hebrew": "איזה מחשבה טובה, תודה ששמת לב",
+      "transliteration": "e-IZE maCHSH-VA TOV-a, TO-da she-SAM-ta LEV",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "You don’t have to handle it alone",
+      "hebrew": "אתה לא צריך להתמודד עם זה לבד",
+      "transliteration": "a-TA lo Tsa-RICH le-TA-mod ed ze LEV",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’ll listen, no fixing right now",
+      "hebrew": "אני מקשיב",
+      "transliteration": "a-NI mekHA-VEV, bi-LI le-NSA-ot LE-Taken A-CHSHAV",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’ll share the credit, you deserve it",
+      "hebrew": "אני אחלוק את הקרדיט, מגיע לך",
+      "transliteration": "a-ANI a-CHLUK et ha-KAR-dit, MA-GI-a LE-cha",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Your comfort matters to me",
+      "hebrew": "הנוחות שלך חשובה לי",
+      "transliteration": "ha-NO-CHUT shel-cha CHASHU-VA li",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Let me carry that for a minute",
+      "hebrew": "תן לי לשאת את זה רגע",
+      "transliteration": "ten li le-SHOT et ze RE-ga",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Start the day with one clear intention.",
+      "hebrew": "פתח את היום בכוונה אחת ברורה.",
+      "transliteration": "patch et hayom beKAVANA achat BRURA",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Speak to yourself, gently, like a coach.",
+      "hebrew": "תדבר אל עצמך בעדינות, כמו מאמן.",
+      "transliteration": "tedaBer el atsmecha beEDINut, kemo MAAMEN",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Make discomfort your signal, not your stop.",
+      "hebrew": "אי נוחות היא האות שלך, לא עצירה.",
+      "transliteration": "ay noCHUT hi haOT shelcha, lo ATSIRA",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Train your body, your mind will follow.",
+      "hebrew": "תאמן את הגוף, והמוח ילך אחריו.",
+      "transliteration": "teEMAN et haguf, uMEHa moach yeLech acharav",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Choose progress, even if it's messy.",
+      "hebrew": "תבחר התקדמות, גם אם זה מבולגן.",
+      "transliteration": "teBACHER hitKADmut, gam im ze MEVULGAN",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Before reacting, pause and ask why.",
+      "hebrew": "לפני שמגיבים, עוצרים ושואלים למה.",
+      "transliteration": "lifnei sheMEGIVIM, oTSRIM veSHOELIM laMAH",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Turn every lesson into a next action.",
+      "hebrew": "הפוך כל שיעור לצעד הבא.",
+      "transliteration": "hafeCHOK kol SHIUR leTSEd haBA",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I choose love, even on hard days",
+      "hebrew": "אני בוחר באהבה, גם בימים קשים",
+      "transliteration": "ani BOHER baAHava, gam BYAMIM kASHIM",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Say my name, and I settle",
+      "hebrew": "תגיד את השם שלי, ואני נרגע",
+      "transliteration": "TAGID et haSHEM sheLI, veANI nERGA",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Your hug is my safe place",
+      "hebrew": "החיבוק שלך הוא מקום בטוח בשבילי",
+      "transliteration": "haCHIVUK shelkha hu MOKOM beTÚACh biSHVILI",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’m listening, tell me what’s real",
+      "hebrew": "אני מקשיב, תספר לי מה באמת קורה",
+      "transliteration": "ani MEKSHIV, tesAPeR LI mah baEMET KORe",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "We laugh, and my stress melts",
+      "hebrew": "אנחנו צוחקים, והלחץ נמס לי",
+      "transliteration": "anACHNU TSOCHAKIM, veHLAHATS nEMAS LI",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Let’s slow down and hold each other",
+      "hebrew": "בוא נוריד הילוך, ונחבק אחד את השנייה",
+      "transliteration": "ba’NURID HIYLOCH, veNACHBOK ECHAD et haSHNÍYAH",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "I’m proud to love you out loud",
+      "hebrew": "אני גאה לאהוב אותך בקול רם",
+      "transliteration": "ani GEA laAHOV otkha beKOL RAM",
+      "category": "Love",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Let your day breathe, gently",
+      "hebrew": "תני ליום לנשום, בעדינות",
+      "transliteration": "tni la-yom leHinshem, be-EDinut",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "You’re allowed to start over today",
+      "hebrew": "מותר לך להתחיל מחדש היום",
+      "transliteration": "mutar leKha leHatchil me-CHADASH ha-YOM",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Choose one habit that feels kind",
+      "hebrew": "בחר",
+      "transliteration": "beCHOR ehReHg aHAD she-MERGISH TOV",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Move slowly, still you’re making progress",
+      "hebrew": "תזוז לאט, ועדיין יש התקדמות",
+      "transliteration": "tZZUZ le-AT, ve-od Yesh hitKaDMUT",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Name it, then let it pass",
+      "hebrew": "תן שם לרגש, ואז תן לו לעבור",
+      "transliteration": "ten Shem la-REGESH, ve-az ten lo la-AVOR",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Spend time on what restores you",
+      "hebrew": "תן זמן למה שמחזיר לך כוחות",
+      "transliteration": "ten ZMAN la-MA she-meHAZIR lekha KOCHOT",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "Today, pick calm over control",
+      "hebrew": "היום בחר בשקט במקום שליטה",
+      "transliteration": "ha-YOM beCHOR be-ShEket u-ve-MEkom sheLITA",
+      "category": "Positive Life",
+      "generated_at": "2026-11-30T20:31:54.422716"
     }
   ],
-  "last_updated": "2026-11-29T16:31:11.241655"
+  "last_updated": "2026-11-30T20:31:54.422716"
 }
