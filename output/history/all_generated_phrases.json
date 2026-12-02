@@ -61099,7 +61099,399 @@
       "transliteration": "ha-YOM beCHOR be-ShEket u-ve-MEkom sheLITA",
       "category": "Positive Life",
       "generated_at": "2026-11-30T20:31:54.422716"
+    },
+    {
+      "english": "How long is this line taking?",
+      "hebrew": "כמה זמן לוקח הקו הזה, בערך?",
+      "transliteration": "kama zman lo keakh ha-kav ha-zeh, BĔERĔCH",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Is this seat free, by chance?",
+      "hebrew": "הכיסא הזה פנוי, במקרה?",
+      "transliteration": "ha-KISE ha-zeh PA-NUI, be-ME-Ke",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Does this bus go by the beach?",
+      "hebrew": "האוטובוס הזה עובר ליד החוף?",
+      "transliteration": "ha-o-TOVE-s ha-zeh O-VĚR li-yad HAKOF",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Do I need to move my luggage?",
+      "hebrew": "אני צריך להזיז את המזוודה?",
+      "transliteration": "aNI cha YAL le-hAZIZ et ha-me-ZU-DA",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can I bring my bike on board?",
+      "hebrew": "אפשר להעלות אופניים לאוטובוס?",
+      "transliteration": "EFSAR le-ha ALOT O-Pa-NAYIM le-o-TO-veS",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Is there a restroom on this train?",
+      "hebrew": "יש שירותים ברכבת הזו?",
+      "transliteration": "yesh SHER-U-TIM be-RĔKEVET ha-ZO",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Will this stop at the main station?",
+      "hebrew": "התחנה המרכזית היא גם כאן?",
+      "transliteration": "ha-TAH-na ha-me-RAZ-IT hi gam kaN",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I m allergic to peanuts, sorry.",
+      "hebrew": "אני אלרגי לבוטנים, סליחה.",
+      "transliteration": "ani alerghi le-votanīm, sliča.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can we get separate checks, please?",
+      "hebrew": "אפשר לקבל חשבונות נפרדים, בבקשה?",
+      "transliteration": "efshar lekabel ḥeshbonot nifradim, bevakasha?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Do you offer halal options here?",
+      "hebrew": "אתם מציעים אפשרויות כשרות?",
+      "transliteration": "atem motz'im efshariyot kašrut?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Is there a kids menu available?",
+      "hebrew": "יש תפריט לילדים?",
+      "transliteration": "yes tefrīt le-yeladīm?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can I get it well done?",
+      "hebrew": "אפשר לקבל את זה עשוי היטב?",
+      "transliteration": "efshar lekabel et ze asuy hetev?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "What sauces come with this?",
+      "hebrew": "אילו רטבים מגיעים עם המנה הזו?",
+      "transliteration": "eilu r'tavim magiʿim im ha-mana ha-zot?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Could I add extra cheese, please?",
+      "hebrew": "אפשר להוסיף עוד גבינה, בבקשה?",
+      "transliteration": "efshar lehašid od gevina, bevakasha?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Let’s swap family recipes tonight, okay?",
+      "hebrew": "בואי נחליף מתכונים משפחתיים הערב, בסדר?",
+      "transliteration": "Boi naḥlif metakim mishpaḥtiim ha-erev, BEsEDR?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I love hearing how weddings start.",
+      "hebrew": "אני אוהב לשמוע איך מתחילים חתונות.",
+      "transliteration": "Ani ohev lishmoa ekh MITKHILIM ḥatunot.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "We write wishes on tiny notes.",
+      "hebrew": "אנחנו כותבים משאלות על פתקים קטנים.",
+      "transliteration": "Anáḥnu kotevim mishaAlot al pItkim qeṭanim.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Before the walk, we say a blessing.",
+      "hebrew": "לפני שיוצאים, אנחנו אומרים ברכה.",
+      "transliteration": "Lifné shiotsim, anáḥnu omrim BRAKHA.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I learned this song from my grandmother.",
+      "hebrew": "למדתי את השיר הזה מהסבתא שלי.",
+      "transliteration": "LamadTI et ha-Shir haZE me-ha-SAvta sheli.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "On the first night, we welcome guests.",
+      "hebrew": "בלילה הראשון אנחנו מקבלים אורחים בחום.",
+      "transliteration": "Be-LAYLA ha-RIshon anáḥnu mekabelim ORḥim Be-ḥOM.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "We keep a lantern tradition for spring.",
+      "hebrew": "אנחנו שומרים על מסורת עששיות לאביב.",
+      "transliteration": "Anáḥnu shOMrim al mEsoret a-ashsiyot la-AVIV.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I brought sparkling water and juice.",
+      "hebrew": "הבאתי מים מוגזים ומיץ.",
+      "transliteration": "HEVATI mayim MUGAZIM uMEITZ.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can you save me a first slice?",
+      "hebrew": "אפשר לשמור לי פרוסה ראשונה?",
+      "transliteration": "EFSHAR LISHMOR LI PROSA RISHONA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Let s do a quick toast together.",
+      "hebrew": "בואו נעשה טוסט קצר ביחד.",
+      "transliteration": "BE-VAU NA'ASEH TOAST KATSAR B'YACHAD.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "The decorations look amazing in person.",
+      "hebrew": "הקישוטים נראים מדהים כשמגיעים למקום.",
+      "transliteration": "HAKISHUTIM NIR'IM MEDEIM KESHE-MAGI'IM LAMAKOM.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I m bringing homemade cookies for everyone.",
+      "hebrew": "אני מביא עוגיות ביתיות לכולם.",
+      "transliteration": "ANI MEVI EGUTZIOT BEIT IYOT L'KULAM.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Where can we hang our coats?",
+      "hebrew": "איפה אפשר לתלות את המעילים?",
+      "transliteration": "EIFO EFSHAR LITLOT ET HA-ME'ILIM?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I can take photos while you relax.",
+      "hebrew": "אני יכול לצלם בזמן שאת נרגעת.",
+      "transliteration": "ANI YAKHOL LITZ LOM BIZMAN SHE-AT NIR'ET.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can we lock in a time?",
+      "hebrew": "אפשר לנעול שעה, בבקשה?",
+      "transliteration": "EFSher leenol SHA, bevakasha?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I want to confirm the meeting date.",
+      "hebrew": "אני רוצה לאשר את תאריך הפגישה.",
+      "transliteration": "Ani rotseh leasher et taarikh ha-fgisha.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Which location works best for you?",
+      "hebrew": "איזה מקום הכי מתאים לך?",
+      "transliteration": "Eizeh makom haki matiaim lekha?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Do you want it in person or Zoom?",
+      "hebrew": "את זה לעשות פנים אל פנים או בזום?",
+      "transliteration": "Et zeh la'asot panim el panim o bazoom?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Let me suggest a couple of times.",
+      "hebrew": "בוא נציע כמה שעות אפשריות.",
+      "transliteration": "Bo na'itzeh kama sha'ot efshariyot.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Should we plan for 45 minutes?",
+      "hebrew": "לתכנן על ארבעים וחמש דקות?",
+      "transliteration": "Letakenan al arba'im u-chamesh dakot?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Can we move it if plans change?",
+      "hebrew": "אפשר להזיז אם משהו משתנה?",
+      "transliteration": "Efsher lehaziz im mishhehu mishtane?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Good to meet you in person.",
+      "hebrew": "טוב לפגוש אותך פנים אל פנים.",
+      "transliteration": "Tov LIF-GOSH oT-Kha FA-nim el FA-nim.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I’m new to the area, honestly.",
+      "hebrew": "אני חדש כאן באמת.",
+      "transliteration": "Ani CHADASH ka-an BE-EMET.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Do you come to events like this?",
+      "hebrew": "אתם באים לאירועים כאלה לעיתים?",
+      "transliteration": "A-Tem ba-im le-i-RO-IM ka-EL eh-LEE-tim?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "By the way, I’m from abroad.",
+      "hebrew": "דרך אגב, אני מחו ל לארץ.",
+      "transliteration": "Derekh agav, ani me-CHU TZ le-ERETZ.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "That sounds really interesting, tell me!",
+      "hebrew": "זה נשמע ממש מעניין, תספר לי!",
+      "transliteration": "Ze nis-MA MAMASH ME-in-yen, te-SAPeR li!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Do you have any favorite places nearby?",
+      "hebrew": "יש לך מקומות מועדפים קרוב ל פה?",
+      "transliteration": "Yesh le-Kha MIK-HOMOT MOO-daf-FIM KA-rov la-Po?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I love hearing about your background.",
+      "hebrew": "כיף לשמוע על הרקע שלך.",
+      "transliteration": "Kef LIS-MOA al ha-REKE ha-SHEL-kha.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I can do the next right thing",
+      "hebrew": "אני יכולה לעשות את הדבר הבא הנכון",
+      "transliteration": "Ani YC'OLA la'asot et haDavar haBa haNACHON",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Today I move, even if it's messy",
+      "hebrew": "היום אני זזה, גם אם זה מבולגן",
+      "transliteration": "Hayom ANI ZAZA, gam im ze MABULGAN",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Strength is asking for clarity",
+      "hebrew": "כוח הוא לשאול בשביל בהירות",
+      "transliteration": "KO'ACH hu laSHOEL biSHVIL BEHIRET",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I will not abandon myself",
+      "hebrew": "אני לא נוטשת את עצמי",
+      "transliteration": "Ani lo NO'teshet et ATZMI",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I choose calm over control",
+      "hebrew": "אני בוחרת שקט על פני שליטה",
+      "transliteration": "Ani VO'CHERET SHEKET al penei SHELITA",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "My body can handle stress",
+      "hebrew": "הגוף שלי יודע להתמודד עם לחץ",
+      "transliteration": "haGUF SHELI YODEA leHITMODD with LA'ATS",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I can start small and stay steady",
+      "hebrew": "אני יכולה להתחיל קטן ולהישאר יציבה",
+      "transliteration": "Ani YEC'OLA leHATCHIL KATAN uLeheSHaER YETZIVA",
+      "category": "Strength",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I breathe, and I let go a little.",
+      "hebrew": "אני נושם, ומשחרר קצת.",
+      "transliteration": "ani NOSheM, uMEshACHER KTsAT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I watch urges pass like clouds.",
+      "hebrew": "אני צופה בדחפים שעוברים כמו עננים.",
+      "transliteration": "ani tsoFEH beDAKH́Fim SHEhOVRIM kE-mo ENANIM",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "My mind wanders, I come back kindly.",
+      "hebrew": "המחשבה שלי נודדת, ואני חוזר אליה בעדינות.",
+      "transliteration": "haMACHsheva SHEli NOdeDet, veAni HOzer eLIA bEDeNUT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I soften my schedule, one minute at a time.",
+      "hebrew": "אני מרכך את הלו״ז שלי, דקה אחר דקה.",
+      "transliteration": "ani meRAKHֵK et haLUZ sheLI, DEKA aCHAR DEKA",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "Inhale peace, exhale less effort.",
+      "hebrew": "שאיפה של שקט, נשיפה של פחות מאמץ.",
+      "transliteration": "SHEiPah shel SHEKET, nEshiFA shel PACHOT MAAMATS",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I listen for what my body wants.",
+      "hebrew": "אני מקשיב למה הגוף שלי צריך.",
+      "transliteration": "ani MEkASHiv laMA haGUF SHEli TSAriKH",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
+    },
+    {
+      "english": "I feel the air at my nose.",
+      "hebrew": "אני מרגיש את האוויר על האף שלי.",
+      "transliteration": "ani MERGISH et haAvir al haAF sheLI",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-02T04:59:11.829967"
     }
   ],
-  "last_updated": "2026-11-30T20:31:54.422716"
+  "last_updated": "2026-12-02T04:59:11.829967"
 }
