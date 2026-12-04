@@ -871,7 +871,39 @@
     {
       "category": "Perseverance",
       "date": "2026-12-03"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-04"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-04"
     }
   ],
-  "last_updated": "2026-12-03T09:26:26.497665"
+  "last_updated": "2026-12-04T16:31:20.732767"
 }
