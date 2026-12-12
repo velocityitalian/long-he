@@ -1127,7 +1127,39 @@
     {
       "category": "Success",
       "date": "2026-12-12"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-12"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-12"
     }
   ],
-  "last_updated": "2026-12-12T00:50:20.289985"
+  "last_updated": "2026-12-12T23:22:36.888337"
 }
