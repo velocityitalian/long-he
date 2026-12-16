@@ -66587,7 +66587,399 @@
       "transliteration": "kshe'ani meFager, ani ChoZER YASHAR",
       "category": "Perseverance",
       "generated_at": "2026-12-16T03:11:36.950335"
+    },
+    {
+      "english": "I notice, and I don’t rush.",
+      "hebrew": "אני מבחין, ולא ממהר.",
+      "transliteration": "ani mevachine, velo meHAR.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I bring attention to my hands.",
+      "hebrew": "אני מביא תשומת לב לידיים שלי.",
+      "transliteration": "ani mevi teShUmet lev laYadaim sheli.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Right now, I practice being here.",
+      "hebrew": "בדיוק עכשיו, אני מתרגל להיות כאן.",
+      "transliteration": "beDIUk akhSHAV, ani mitRAGEL liH'yot kaN.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I feel the moment through my skin.",
+      "hebrew": "אני מרגיש את הרגע דרך העור.",
+      "transliteration": "ani meרגish et haREGa דרך haOR.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I soften my face, little by little.",
+      "hebrew": "אני מרכך את הפנים שלי, טיפ טיפה.",
+      "transliteration": "ani meRakhEh et haPANIM sheli, TIP tipa.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I let my shoulders rest heavy.",
+      "hebrew": "אני מניח לכתפיים לשקוע בכבדות.",
+      "transliteration": "ani maNIach leKetefayim lishkOaA b'kheDut.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I choose kindness toward myself now.",
+      "hebrew": "אני בוחר לבקש חסד עם עצמי עכשיו.",
+      "transliteration": "ani voHRE leVAKesh khesED im atzmi akhSHAV.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Turn silence into creative momentum",
+      "hebrew": "הפוך שתיקה לתנופה יצירתית, ומשם זה זורם",
+      "transliteration": "haFOKH SHETIKHA LETNUPA YETZIRATIT, UMISHAM ZE ZOREM",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Make a rule, then break it",
+      "hebrew": "קבע חוק אחד, ואז תשבור אותו בעדינות",
+      "transliteration": "KEVA KHOK ECHAD, VEAZ TESHBOR OTO BEEDINUT",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Follow one tiny detail all the way",
+      "hebrew": "תעקוב אחרי פרט קטן אחד, עד שהוא מוביל אותך",
+      "transliteration": "TAKHEV AKHAREI PEERT KATAN ECHAD, AD SHEHU MOVEIL OTkha",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Borrow a stranger’s perspective for five minutes",
+      "hebrew": "קח נקודת מבט של זר לחמש דקות, בלי להתנצל",
+      "transliteration": "KACH NEKUDAT MEVET SHEL ZAR LECHAMESH DAKKOT, BLI LEHITNATZEL",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Let your hands doodle before deciding",
+      "hebrew": "תן לידיים לחרטט רגע לפני שמחליטים",
+      "transliteration": "TEN LAYADAYIM LEKHARTEET REGA LIFNEI SHEM MEKHALITIM",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Write three endings, choose later",
+      "hebrew": "תכתוב שלושה סופים, ותבחר אחר כך",
+      "transliteration": "TIKHTOV SHLOSHA SOFIM, VE TIVCHAR ACHAR KAKH",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Sketch a map of the problem",
+      "hebrew": "שרטט מפת דרכים לבעיה, ואז תראה כיוונים",
+      "transliteration": "SHARTET MAPH DEREKHIM LA-VEYAH, AZ TIR'EH KHIVUNIM",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Plant one seed, today.",
+      "hebrew": "טמן",
+      "transliteration": "TOMEN y ZERA echad hayom.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Turn doubt into one concrete question.",
+      "hebrew": "הפוך",
+      "transliteration": "HAFOKH y SEFEK LISH ELA echad BEROA.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Ask, what’s the next smallest step?",
+      "hebrew": "שאל",
+      "transliteration": "SHAAL y, MAH HATSAED hakATAN HABA.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Say it out loud, I can learn.",
+      "hebrew": "תגיד",
+      "transliteration": "TAGID y B'KOL, ANI YACHOL / YA CHOL lELAMED.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Clean your schedule for one priority.",
+      "hebrew": "פנה",
+      "transliteration": "FANEH y MAKOM BALUACH L'ZMAN echad EDIPUT.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Track one change for seven days.",
+      "hebrew": "עקוב",
+      "transliteration": "EKOv y ACHAR SHINUI echad B'MSheCHACH SHA'AH YAMIM.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Keep going when motivation disappears.",
+      "hebrew": "תמשיך",
+      "transliteration": "TAMSHICH y GAM KESHEHA-MOTIVATZIA NEELAMET.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "How much is the discount now?",
+      "hebrew": "כמה אחוזי הנחה יש עכשיו?",
+      "transliteration": "KAMA ECHUZEI HANOAH YESH ACHSHAV?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "What’s the total before checkout?",
+      "hebrew": "מה סך הכול לפני התשלום בקופה?",
+      "transliteration": "MA SECH KOLOL LIFNEI HATASHLOM BAKUPA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Is there a bundle deal here?",
+      "hebrew": "יש מבצע על קנייה של כמה פריטים?",
+      "transliteration": "YESH MIVCAH AL KNIYAH SHEL KAMA PRITIM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Are there coupons I can use?",
+      "hebrew": "אפשר להשתמש בקופונים כאן?",
+      "transliteration": "EF-SHAR LEHISH-TAMESH BEKOUPONIM KAN?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Do you have any price matching?",
+      "hebrew": "אתם עושים התאמת מחיר?",
+      "transliteration": "ATEM OSIM HITAMAT MECHIR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "What’s cheaper, online or in store?",
+      "hebrew": "יותר זול לקנות אונליין או כאן בחנות?",
+      "transliteration": "YOTER ZOL LIKNOR ON-LAIN O O KAH BAH-CHUT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Does the price change by quantity?",
+      "hebrew": "המחיר משתנה לפי כמות?",
+      "transliteration": "HAMECHIR MISHTANEH LFI KAMUT?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Thanks for showing up, for real.",
+      "hebrew": "תודה שבאת באמת, לעמוד לצידי.",
+      "transliteration": "ToDA she-va-ta ba-EMET, la-amod l'tzi-di.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I’m grateful you slowed down with me.",
+      "hebrew": "אני מודה לך שהאטת איתי.",
+      "transliteration": "Ani mo-DEH lekha she-ha-AT-ta it-i.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Thank you for asking one more question.",
+      "hebrew": "תודה ששאלת עוד שאלה אחת.",
+      "transliteration": "ToDA she-SHA-AL-ta od SHA-‘A la ech-a-t.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I appreciate your patience with my pace.",
+      "hebrew": "תודה על הסבלנות בקצב שלי.",
+      "transliteration": "ToDA al ha-seVlanut ba-KESB she-li.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Thank you for catching the little details.",
+      "hebrew": "תודה ששמת לב לפרטים הקטנים.",
+      "transliteration": "ToDA she-SHAM-ta lev la-PE-RA-tim ha-KE-tanim.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Your support made me feel seen.",
+      "hebrew": "העזרה שלך גרמה לי להרגיש שרואים אותי.",
+      "transliteration": "Ha-eZRAH she-lkha g’rOM-a li le-HAR-gish she-RO-‘im o-ti.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Thanks for not rushing my answer.",
+      "hebrew": "תודה שלא לחצת על התשובה שלי.",
+      "transliteration": "ToDA she-lo laHATZ-ta al ha-tSHU-VA she-li.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I need a same-day checkup, please",
+      "hebrew": "אני צריך בדיקה היום, בבקשה",
+      "transliteration": "Ani tzarih bedika hayom, BEVAKASHA",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Is the doctor available right now?",
+      "hebrew": "הרופא זמין עכשיו?",
+      "transliteration": "Ha-rofe za-min AKSHAV?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Do you have evening hours today?",
+      "hebrew": "יש שעות ערב היום בבית המרקחת?",
+      "transliteration": "Yesh SHOT-ay erev hayom be-veit ha-MARKAhat?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Can you measure my temperature?",
+      "hebrew": "אפשר למדוד לי חום?",
+      "transliteration": "Efshar laMODD li CHOM?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Do you carry baby medicine here?",
+      "hebrew": "יש לכם תרופה לתינוקות כאן?",
+      "transliteration": "Yesh la-chem TE-ru-fa le-TI-no-khot KHA-n?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I need a refill, but it's urgent",
+      "hebrew": "אני צריך חידוש מרשם, זה דחוף",
+      "transliteration": "Ani tzarih chi-DUSH MERA-SHEM, ZE DACHUF",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Where do I go for vaccinations?",
+      "hebrew": "איפה עושים חיסונים, בבית המרקחת או אצל רופא?",
+      "transliteration": "Ei-fa a-osim chi-su-nim, be-veit ha-MARKAhat o ets el rofe?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Are you free after work today?",
+      "hebrew": "את פנויה אחרי העבודה היום?",
+      "transliteration": "at penuya acharei ha-avoda hayom?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Let's meet for a late coffee.",
+      "hebrew": "בואי ניפגש לקפה מאוחר.",
+      "transliteration": "boi nיפגש le-kafe me'uchar.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Where should we go, your pick?",
+      "hebrew": "לאן נלך, מה בא לך?",
+      "transliteration": "le-an nechlekh, ma ba lach?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I want to hear you talk more.",
+      "hebrew": "אני רוצה לשמוע אותך עוד קצת.",
+      "transliteration": "ani rotze lishmoa otcha od ktsat.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Kiss me like you mean it.",
+      "hebrew": "תנשקי אותי כאילו את מתכוונת לזה.",
+      "transliteration": "tanishki oti ke-ilu at metkaveenet la-ze.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Can we do something quiet tonight?",
+      "hebrew": "אפשר משהו שקט הערב?",
+      "transliteration": "efshar mashehu shaket ha-erev?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "I’m stealing five minutes for us.",
+      "hebrew": "אני גונב לנו חמש דקות.",
+      "transliteration": "ani gonev lanu khamesh dakot.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Tonight, one tiny Hebrew paragraph",
+      "hebrew": "הערב, פסקה קטנה אחת בעברית",
+      "transliteration": "ha-Erev, PE-sakah KTA-nah ECHAT b’iv-rit",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "After coffee, practice five new words",
+      "hebrew": "אחרי קפה, תתרגל חמש מילים חדשות",
+      "transliteration": "a-charei KAFEH, t’te-rgel CHAMESH mi-LIM CHA-da-shot",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Make it streak, not sporadic",
+      "hebrew": "תבנה רצף, לא רק פעם בכמה זמן",
+      "transliteration": "t’va-neH RETZEF, lo rak pa-am b’KHA-mim zman",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Pick one micro goal before work",
+      "hebrew": "לפני העבודה, בחר מטרה קטנה אחת",
+      "transliteration": "liph-nei ha-a-vo-DAH, va-CHER ME-taH KTA-nah ECHAT",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Leave yourself a trail for tomorrow",
+      "hebrew": "תשאיר לעצמך סימן להמשך מחר",
+      "transliteration": "ta-sheir le-atz-mech SIMAN le-he-mesh ma-CHAR",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Read aloud, even if it’s messy",
+      "hebrew": "תקרא בקול רם, גם אם זה יוצא עקום",
+      "transliteration": "te-KRA b’khol RAM, gam im ze yo-tseh E-KOM",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
+    },
+    {
+      "english": "Switch on Hebrew, then walk away",
+      "hebrew": "תדליק עברית, ואז תן לזה להמשיך",
+      "transliteration": "ta-dLIK iv-rit, ve-az ten la-zeH le-him-shich",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T18:22:52.481097"
     }
   ],
-  "last_updated": "2026-12-16T03:11:36.950335"
+  "last_updated": "2026-12-16T18:22:52.481097"
 }
