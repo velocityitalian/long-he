@@ -69331,7 +69331,399 @@
       "transliteration": "tazkirì le-atzmékh, ani o-sefet mishpatím, lo tsiuním",
       "category": "Motivation",
       "generated_at": "2026-12-21T17:14:08.607322"
+    },
+    {
+      "english": "Do prices include VAT or tax?",
+      "hebrew": "האם המחיר כולל מע\"מ או מס?",
+      "transliteration": "HaMCHIIR KOLLEL ma\"am o MAS?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "How do you calculate the final bill?",
+      "hebrew": "איך מחשבים את הסכום הסופי?",
+      "transliteration": "Eikh MEMHASHEVIM et haSOHOM haSOFI?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Are there any hidden fees included?",
+      "hebrew": "יש עמלות או עלויות נוספות במחיר?",
+      "transliteration": "Yesh AMALOT o aLOYOT NOSEFOT baMCHIIR?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "What’s the price per kilogram?",
+      "hebrew": "כמה זה עולה לקילו?",
+      "transliteration": "KAMAH ze OLEH LAKILO?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can I weigh it for me here?",
+      "hebrew": "אפשר לשקול כאן בבקשה?",
+      "transliteration": "EFSHAR LISKOIL KAN bevAKASHA?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Do you offer price tags by category?",
+      "hebrew": "המחירים מסודרים לפי קטגוריות?",
+      "transliteration": "haMCHIIRIM MESUDARIM leFI KATegoriyot?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Is this item discounted for members?",
+      "hebrew": "הפריט הזה בהנחה לחברים?",
+      "transliteration": "haPARIT haZEH beHANA A leHAVERIM?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "First date nerves, but I’m smiling.",
+      "hebrew": "יש לי קצת דייט ראשון עצבים, אבל אני מחייכת.",
+      "transliteration": "Yesh li ktsat deit rishon ATsavim, aval ani meCHAYechet.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "What kind of flirting do you like?",
+      "hebrew": "איזה סוג של פלירטוט אתה אוהב?",
+      "transliteration": "Eizeh SOg shel PLIRtut atah OHEV?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Tell me your best late-night plan.",
+      "hebrew": "ספר לי מה התוכנית הכי טובה שלך ללילה מאוחר.",
+      "transliteration": "Tsaer li ma ha-TOCHnit ha-Ki toVA shelkha la-LAylah meUCHaR.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I love your laugh, it’s contagious.",
+      "hebrew": "אני מתה על הצחוק שלך, הוא מדביק.",
+      "transliteration": "Ani MEHta al ha-TSeCHOK shelkha, hu meDABeQ.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can I take you to dessert tonight?",
+      "hebrew": "אפשר לקחת אותך לקינוח הערב?",
+      "transliteration": "Efsher LAKHet otkha le-KiNOaCH ha-ERev?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "No pressure, just enjoying you.",
+      "hebrew": "בלי לחץ, פשוט ליהנות ממך.",
+      "transliteration": "Bli laTS, peSHUT leHENoT miMekha.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Hold up, what was your first love?",
+      "hebrew": "רגע, מה היה האהוב הראשון שלך?",
+      "transliteration": "REGa, ma haYA ha-AHUv ha-RISHON shelkha?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I start messy, then get better",
+      "hebrew": "אני מתחיל מבולגן ואז משתפר",
+      "transliteration": "ani MATECHIL meVOlGAN ve'AZ MISHTAPER",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I measure progress, not my mood",
+      "hebrew": "אני מודד התקדמות, לא את המצברוח",
+      "transliteration": "ani MOdeDET HATKADmut, lo et haMATSbE'ach",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "One goal, one calendar, I move",
+      "hebrew": "מטרה אחת, יומן אחד, אני זז",
+      "transliteration": "MEtra aCHAT, yoMAN aCHAT, ANI ZAZ",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I ask for help before I freeze",
+      "hebrew": "אני מבקש עזרה לפני שאני קופא",
+      "transliteration": "ani meBAKESh eZRA lifNEI she'ANI KO'PEA",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Today I do the next right step",
+      "hebrew": "היום אני עושה את הצעד הבא הנכון",
+      "transliteration": "hayom ani OSEH et haTSa'AD haBA haNACHON",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I keep promises, even small ones",
+      "hebrew": "אני מקיים הבטחות, גם קטנות",
+      "transliteration": "ani meKAYeM havTACHot, gam Ketanot",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I practice like someone who improves",
+      "hebrew": "אני מתרגל כמו שמישהו משתפר",
+      "transliteration": "ani mitRAGEL keMO sheMiSheHU MISHTAPER",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Is it really that windy today?",
+      "hebrew": "באמת כל כך רוּחַ היום?",
+      "transliteration": "Be-emet kol kakh RUACH hayom?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Do you hear any birds singing?",
+      "hebrew": "את שומעת ציפורים שרות?",
+      "transliteration": "At shome'at TZIPorim SHAROT?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Looks like rain is far off.",
+      "hebrew": "נראה שהגשם עוד רחוק.",
+      "transliteration": "Nir'eh she-haGASHem od RACHOK.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I’m sweating a bit already.",
+      "hebrew": "אני מַזיע קצת כבר.",
+      "transliteration": "Ani MAZIA' ktsat kvar.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Is the sun setting behind clouds?",
+      "hebrew": "האם השמש שקועה מאחורי עננים?",
+      "transliteration": "Ha'im haSHEMESH SHEku'ah me-achorei ENANIM?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Traffic feels worse in this weather.",
+      "hebrew": "הכבישים מרגישים עמוסים יותר במזג האוויר הזה.",
+      "transliteration": "HaKVIshim mirgasim AMUSIM yoter be-MEZEG ha-AVIR ha-zeh.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Do you feel that cool breeze now?",
+      "hebrew": "מרגיש לך את הרוח הקרירה עכשיו?",
+      "transliteration": "MARGISH lekha et haRUACH ha-KERI'ra AKhshav?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I feel safe, like I can breathe.",
+      "hebrew": "אני מרגישה בטוחה, כמו שאפשר לנשום.",
+      "transliteration": "ani betuḥa, kmo she-eefshar LINshom.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I’m a little jealous, not proud.",
+      "hebrew": "אני קצת מקנאה, לא הכי גאה בזה.",
+      "transliteration": "ani K'TsAT me-khANa, lo haki GAa ba-zeh.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Right now I feel strangely peaceful.",
+      "hebrew": "כרגע אני מרגישה שלוה מוזרה.",
+      "transliteration": "kHshav ani SHE-loh MU-zeh.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "That news shocked me, honestly.",
+      "hebrew": "החדשות האלה זעזעו אותי, באמת.",
+      "transliteration": "ha-khadashot ha-eleh zee-zo'u OTI, be-EMET.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I feel lonely even in a crowd.",
+      "hebrew": "אני מרגישה בודדה גם בתוך קהל.",
+      "transliteration": "ani BU-dah gam be-toch KA-hal.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I’m frustrated, but I won’t quit.",
+      "hebrew": "אני מתוסכלת, אבל אני לא אוותר.",
+      "transliteration": "ani me-to-skhE-let, aval ani lo OV-er.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I feel hopeful, and it scares me.",
+      "hebrew": "אני מרגישה תקווה, וזה מפחיד אותי.",
+      "transliteration": "ani me teKVA, ve-zeh MAPHID OTI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Hi, do you have fresh bagels?",
+      "hebrew": "היי, יש לכם בגטאות טריים?",
+      "transliteration": "Hay, yesh lachem BAGELIM TRAYIM?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "What time do you restock pastries?",
+      "hebrew": "באיזו שעה אתם ממלאים שוב את המאפייה?",
+      "transliteration": "B EIZU SHA-AH atem MEMALEIM SOv et hAMAFIYAH?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Do you offer oat-free options today?",
+      "hebrew": "יש משהו בלי שיבולת שועל היום?",
+      "transliteration": "Yesh MISHEHU BLI SHIBOLEt SHU'AL hayom?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can I add cinnamon to my latte?",
+      "hebrew": "אפשר להוסיף קינמון ללָאטֶה שלי?",
+      "transliteration": "EFSHAR leHOSIF KINMON laLAAteH SHELI?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Do you have decaf coffee on tap?",
+      "hebrew": "יש קפה נטול קפאין בקפה של הבר?",
+      "transliteration": "Yesh KAFE naTOl KAFEIN b KAFE shel HaBAR?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "How much is the brunch combo?",
+      "hebrew": "כמה עולה קומבו ברנץ'?",
+      "transliteration": "KAMAH OLEH KOMbo BERNTSH?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can we sit inside for a while?",
+      "hebrew": "אפשר לשבת בפנים קצת זמן?",
+      "transliteration": "EFSHAR LISHEV B PAnim KTSAT ZMAN?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I want to deposit a check",
+      "hebrew": "אני רוצה להפקיד צ'ק, בבקשה",
+      "transliteration": "Ani ROTze lehafkid tsek, bevakash",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "How do I pay my mortgage here",
+      "hebrew": "איך משלמים כאן משכנתא, בבנק",
+      "transliteration": "Eich MESHalmiM kaN maskhnta, bevank",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can I get a receipt for this",
+      "hebrew": "אפשר קבלה על הפעולה הזאת",
+      "transliteration": "Efsher KABal al ha-PEUL hazot",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "What are the fees for transfers",
+      "hebrew": "כמה עמלות יש על העברות",
+      "transliteration": "Kam AMlaot yesh al hevrot",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "My transfer bounced, what next",
+      "hebrew": "ההעברה חזרה אליי, מה עושים עכשיו",
+      "transliteration": "ha-HavRA CHazar eLay, ma osim achshav",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can you help me with standing orders",
+      "hebrew": "אפשר עזרה בהוראת קבע",
+      "transliteration": "Efsher EZR baHORAt keva",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I need a tax statement for my bank",
+      "hebrew": "אני צריך אישור למס הכנסה מהבנק",
+      "transliteration": "Ani TSAIRICH IShur leMAs hekHnAsa meha-Bank",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I need help with my push-up tempo.",
+      "hebrew": "אני צריך עזרה בקצב של שכיבות הסמיכה.",
+      "transliteration": "ani tsarich ezra be-keTs shel skiViyot ha-semiKha.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Should I take a longer recovery?",
+      "hebrew": "לעשות הפסקה ארוכה יותר, זה בסדר?",
+      "transliteration": "laasot hefseka aruKha yeter, ze be-seder?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "My wrists hurt during this workout.",
+      "hebrew": "הפרקים שלי כואבים באימון הזה.",
+      "transliteration": "ha-peraqim sheli koeviM ba-iMun ha-zeh.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "How do I warm up my shoulders?",
+      "hebrew": "איך לחמם את הכתפיים לפני אימון?",
+      "transliteration": "eikh le-chamem et ha-khatfeiM lifnei iMun?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Can we work on core stability?",
+      "hebrew": "בוא נעבוד על יציבות הליבה, בבקשה.",
+      "transliteration": "bo ne’avod al yiTsivut ha-liVah, bevaQasha.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "Keep the pace steady, please.",
+      "hebrew": "תשמור על קצב קבוע, בבקשה.",
+      "transliteration": "teshor al keTsav kaVuA, bevaQasha.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
+    },
+    {
+      "english": "I think my form is improving.",
+      "hebrew": "נראה לי שהטכניקה שלי משתפרת.",
+      "transliteration": "nir’e li she-ha-tekhniqa sheli mishtaPeret.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T15:19:36.966548"
     }
   ],
-  "last_updated": "2026-12-21T17:14:08.607322"
+  "last_updated": "2026-12-22T15:19:36.966548"
 }
