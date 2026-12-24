@@ -70115,7 +70115,399 @@
       "transliteration": "Anachnu ovrim yachad rega'im miv-chim",
       "category": "Friendship",
       "generated_at": "2026-12-23T15:12:07.968478"
+    },
+    {
+      "english": "Write it down, then just begin.",
+      "hebrew": "תכתוב את זה, ואז פשוט להתחיל.",
+      "transliteration": "teCHtoV et zeh, aKHSHAV pashut l'hatchIL.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Notice your triggers, then change one move.",
+      "hebrew": "תשים לב לטריגרים שלך, ואז תשנה צעד אחד.",
+      "transliteration": "teshIM lev laTRIgiRim shelkha, aKHSHAV tashiN tsead eCHAD.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Ask for help, even if it’s small.",
+      "hebrew": "תבקש עזרה, גם אם זה קטן.",
+      "transliteration": "tEVAKESH EZra, gam im zeh kaTAN.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Turn shame into a kinder fact.",
+      "hebrew": "תמיר בושה לעובדה עדינה.",
+      "transliteration": "tameIR BUsha laOVDA aDÍna.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Do a tiny repair after every mistake.",
+      "hebrew": "תעשה תיקון קטן אחרי כל טעות.",
+      "transliteration": "ta'aseh tiKUN kaTAN aCHAREI kol TOO'at.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Protect your sleep like a priority.",
+      "hebrew": "תשמור על השינה שלך כמו עדיפות.",
+      "transliteration": "teshmoR al haSHÍna shelkha kaMO EDIpuT.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Choose one boundary and keep it.",
+      "hebrew": "תבחר גבול אחד, ותעמוד בו.",
+      "transliteration": "teVCHAR GEvUL eCHAD, ve-ta'amod bo.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I m down, let s do it",
+      "hebrew": "אני בקטע, בוא נעשה את זה",
+      "transliteration": "ani betE, BOA naase et ze",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "For real, tell me what happened",
+      "hebrew": "באמת? תגיד לי מה קרה",
+      "transliteration": "beemet? tagid li MA karah",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "That s wild, I did not expect",
+      "hebrew": "זה הזוי, לא ציפיתי לזה",
+      "transliteration": "ze hAZI, lo TSIPITI leze",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "You had me worried for a sec",
+      "hebrew": "הייתי כזה מודאג לרגע",
+      "transliteration": "hAYI tiKhze MODAG laREGa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Chill, I m serious this time",
+      "hebrew": "תירגע, הפעם אני רציני",
+      "transliteration": "tiRGEa, hapeAM ani RETSINI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Don t push me, I ll decide",
+      "hebrew": "אל תדחוף אותי, אני אחליט",
+      "transliteration": "al teDHOEF oti, ani achLIT",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "That offer sounds way too good",
+      "hebrew": "הדיל הזה נשמע טוב מדי",
+      "transliteration": "haDIL haZE nishMAE tov MEdi",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I can slow down, no problem.",
+      "hebrew": "אני יכול להאט, אין בעיה.",
+      "transliteration": "ani YAKHOL leHAA-t, ein BEYA.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Wait, I’m not going anywhere.",
+      "hebrew": "רגע, אני לא הולך לשום מקום.",
+      "transliteration": "rega, ani lo holekh l'SHUM MOKOM.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Take a breath, then go gently.",
+      "hebrew": "תנשום רגע, ואז תתקדם בעדינות.",
+      "transliteration": "TINShem REGA, veAZ TIMTzaED BEDI-nut.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Let’s give it a minute.",
+      "hebrew": "בוא ניתן לזה דקה.",
+      "transliteration": "bo naten LA-ZE DAKA.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I’ll listen fully, then decide.",
+      "hebrew": "אני מקשיב עד הסוף, ואז מחליט.",
+      "transliteration": "ani MEKA-siv ad haSOF, az MACH-liT.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "No need to rush, really.",
+      "hebrew": "אין צורך למהר, באמת.",
+      "transliteration": "en tzoRECH leMAHR, beEMET.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I’ll respond when I’m ready.",
+      "hebrew": "אני אענה כשאני מוכן.",
+      "transliteration": "ani aeNEH ksheANi MUKHAN.",
+      "category": "Patience",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I plan my first call, calmly.",
+      "hebrew": "אני מתכנן את השיחה הראשונה, בשלווה.",
+      "transliteration": "Ani METAKENN et hashICHA HA-RISHONa, BESHLOVA.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I breathe, then start walking.",
+      "hebrew": "אני נושם, ואז מתחיל ללכת.",
+      "transliteration": "Ani NOShEM, VEAZ ME-TCHIL LA-LET.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I brush my teeth, no rushing.",
+      "hebrew": "אני מצחצח שיניים, בלי למהר.",
+      "transliteration": "Ani METZHATCHETCH SHINIIM, BLI LE-MAHER.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I shower, and feel reset.",
+      "hebrew": "אני מתקלח, ומרגיש מאופס.",
+      "transliteration": "Ani ME-TKALACH, u-MER-GISH ME-AU-PAS.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I put my phone on silent mode.",
+      "hebrew": "אני שם את הטלפון על מצב שקט.",
+      "transliteration": "Ani SAM et ha-TELE-FON al MEVZAV SHAKET.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I grab a pen, then open notes.",
+      "hebrew": "אני לוקח עט, ואז פותח הערות.",
+      "transliteration": "Ani LOKHECH ET, VEAZ PO-TECH HA-A-ROT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I set out my clothes for later.",
+      "hebrew": "אני מסדר את הבגדים לערב.",
+      "transliteration": "Ani MAS-DER et ha-BA-GADIM la-ER-EV.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Hi, it is me, quick call?",
+      "hebrew": "היי, זה אני, שיחה קצרה?",
+      "transliteration": "Hay, ze ani, SHICHA KEH-RA.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I’m calling to change our plan.",
+      "hebrew": "אני מתקשר כדי לשנות את התוכנית שלנו.",
+      "transliteration": "Ani mitkaSher kedei leshAn et haTukhnit shelAnu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Can you text me the address?",
+      "hebrew": "אפשר שתשלח לי הודעה עם הכתובת?",
+      "transliteration": "Efshar sheTISH-laH li HO-da-a im haKheTOV-et?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Please call when you finish work.",
+      "hebrew": "תתקשר כשאתה מסיים לעבוד.",
+      "transliteration": "TIT-kaSer kShe-aTa mesayem la-avod.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I got your missed call, thanks.",
+      "hebrew": "קיבלתי שיחה שלא נענתה, תודה.",
+      "transliteration": "KiBalti SHICHA she-lo na-EN-ta, TOD-a.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "What’s the best time to reach you?",
+      "hebrew": "מתי הכי טוב שתוכל לענות לי?",
+      "transliteration": "MI tay ha tov sheukhol la-anOt li?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I can’t talk now, but listen.",
+      "hebrew": "אני לא יכול לדבר עכשיו, אבל תקשיב.",
+      "transliteration": "Ani lo yakhol ledaBer eKhshav, aval TISH-iv.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Ask, what keeps repeating here?",
+      "hebrew": "שאל, מה חוזר וחוזר כאן?",
+      "transliteration": "shaL, ma CHOzer veCHOzer kaN?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Small habits are big decisions.",
+      "hebrew": "הרגלים קטנים הן החלטות גדולות.",
+      "transliteration": "haReGLIM ktaNIM HE haCHLtaT GDUloT.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Pause before reacting, then choose.",
+      "hebrew": "תעצור רגע לפני התגובה, ואז תבחר.",
+      "transliteration": "teEtsor reGa lifNei haTeGOva, veAZ taBCHOR.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "You can be kind and firm.",
+      "hebrew": "אפשר להיות גם עדין וגם תקיף.",
+      "transliteration": "EFSHAR leHYEot gam aDiN veGAM taKIF.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Let questions stay longer than answers.",
+      "hebrew": "תן לשאלות להישאר עוד קצת לפני שמסכמים.",
+      "transliteration": "ten laSHaLOt leHEShaer od ktsat liFnei sheMISkaMIM.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Don’t confuse speed with direction.",
+      "hebrew": "אל תבלבל בין מהיר לבין נכון למסלול.",
+      "transliteration": "al teVaBel ben MEHIR leVayn naKhon laMASLUl.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Choose curiosity over certainty today.",
+      "hebrew": "היום בחר בסקרנות במקום בוודאות.",
+      "transliteration": "haYom vaCHAR besEKRaNUT beMEkom biVDOt.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Which way to baggage claim, please?",
+      "hebrew": "איפה הדרך לאזור איסוף המזוודות, בבקשה?",
+      "transliteration": "EIFO HA-DERECH le-IZUF ha-MEZUDOT, bevakasha?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "How late can I change seats?",
+      "hebrew": "עד מתי אפשר לשנות מושבים?",
+      "transliteration": "AD MATAY EFSHAR leshanot MUSHAVIM?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "I have a wheelchair request.",
+      "hebrew": "יש לי בקשה לכיסא גלגלים.",
+      "transliteration": "YESH LI BAKASHA le-KISE GLGALIM.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Can you tell me about lounge access?",
+      "hebrew": "אפשר הסבר קצר על כניסה ללואונג'?",
+      "transliteration": "EFShAR hasbar kort al KNISA le-LOUNG' ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Where is the prayer room here?",
+      "hebrew": "איפה חדר התפילה כאן?",
+      "transliteration": "EIFO CHEDER ha-TEFILA KAN?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Do you offer stroller parking?",
+      "hebrew": "יש מקום להחנות עגלת תינוק?",
+      "transliteration": "YESH MAKOM le-HANCHOT AGLET TEINOK?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Is there a hotel desk nearby?",
+      "hebrew": "יש דלפק של מלונות קרוב פה?",
+      "transliteration": "YESH DELEFQ shel MELONOT KAROV PO?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Breathe, then choose the calmer option.",
+      "hebrew": "תנשמי, ואז בחרי באפשרות הרגועה יותר.",
+      "transliteration": "tenSHI, ve'AZ baCHRI baEFsharut haRegu'AH yeTER",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Slow down your yes, soften your no.",
+      "hebrew": "תאטי את הכן שלך, ורכי את הלא.",
+      "transliteration": "ta'ATI et haCHeN she'leCHa, veRChi et haLOA",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Let your shoulders drop, not your focus.",
+      "hebrew": "תני לכתפיים לרדת, בלי לאבד מיקוד.",
+      "transliteration": "teNI leCHEtFayim laREDet, beli leABeD MiKUD",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Give your mind a gentle reset.",
+      "hebrew": "תני למוח שלך ריסט עדין.",
+      "transliteration": "teNI laMOaCH shelACH RISt 'aDIN",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Pause, check timing, then speak.",
+      "hebrew": "עצרי, בדקי תזמון, ואז דברי.",
+      "transliteration": "E'TSri, veD'ki TEzMO N, ve'AZ dAVRi",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Balance effort with a light touch.",
+      "hebrew": "איזני בין השקעה לבין נגיעה קלה.",
+      "transliteration": "iZNEI beIN haSHKA'Ah leveN ngi'AH KELA",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
+    },
+    {
+      "english": "Keep your grip loose, your goal clear.",
+      "hebrew": "תחזיקי רפוי, והמטרה תהיה ברורה.",
+      "transliteration": "teCHziKI refuI, vehaMETra tihyeH beRuRAH",
+      "category": "Balance",
+      "generated_at": "2026-12-24T15:06:57.715910"
     }
   ],
-  "last_updated": "2026-12-23T15:12:07.968478"
+  "last_updated": "2026-12-24T15:06:57.715910"
 }
