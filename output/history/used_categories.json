@@ -1607,7 +1607,39 @@
     {
       "category": "Cultural Traditions",
       "date": "2026-12-25"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2026-12-26"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-26"
     }
   ],
-  "last_updated": "2026-12-25T15:10:40.048353"
+  "last_updated": "2026-12-26T14:28:09.937382"
 }
