@@ -1735,7 +1735,39 @@
     {
       "category": "Friendship",
       "date": "2026-12-29"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-30"
     }
   ],
-  "last_updated": "2026-12-29T15:58:40.092747"
+  "last_updated": "2026-12-30T15:34:03.910078"
 }
