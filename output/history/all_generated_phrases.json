@@ -73643,7 +73643,399 @@
       "transliteration": "Efshar leHavi LI et haOKHEL ktsat ACHAR kach?",
       "category": "Ordering Food & Dining",
       "generated_at": "2027-01-01T16:03:03.246864"
+    },
+    {
+      "english": "How much is a day pass?",
+      "hebrew": "כמה עולה כרטיס יומי?",
+      "transliteration": "Kamah ola khartis yomI?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Do I need a ticket for transfers?",
+      "hebrew": "צריך כרטיס גם להחלפה?",
+      "transliteration": "Tzarikh khartis gam lehaakhala?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Is this the right direction for Tel Aviv?",
+      "hebrew": "זה הכיוון הנכון לתל אביב?",
+      "transliteration": "Ze ha-KIVUN ha-nakhon le-Tel Aviv?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Can I pay with Rav-Kav instead?",
+      "hebrew": "אפשר לשלם עם הרב קו במקום?",
+      "transliteration": "Efshar leshalem im ha-RAV KAV bemakom?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Does the driver accept cash tickets?",
+      "hebrew": "הנהג מקבל תשלום במזומן?",
+      "transliteration": "Ha-nehag mekabel tashlum be-mezuman?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Which platform for this train?",
+      "hebrew": "מאיזו רציף הרכבת הזו?",
+      "transliteration": "Mei-eizu RATZIF ha-rakevet ha-zot?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Are there seat reservations here?",
+      "hebrew": "אפשר להזמין מקום מראש כאן?",
+      "transliteration": "Efshar le-hazmin mekom me-rahsh KHA-n?",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I can’t breathe, help me now",
+      "hebrew": "אני לא מצליח לנשום, תעזרו לי עכשיו",
+      "transliteration": "Ani lo metsiách lenashém, ta'azru li ekshav",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "My chest pressure is getting worse",
+      "hebrew": "הלחץ בחזה שלי מחמיר",
+      "transliteration": "HaLáchatz bachéze shelí mekhámír",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I fainted, please send help",
+      "hebrew": "התעלפתי, בבקשה תשלחו עזרה",
+      "transliteration": "Hit'alafti, bevakashá tishl'chu ezrá",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I hit my head, I’m confused",
+      "hebrew": "חטפתי מכה בראש, אני מבולבל",
+      "transliteration": "Chatáfti makhá b'rosh, ani mevulbál",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "My nose won’t stop bleeding",
+      "hebrew": "הדימום מהאף לא מפסיק",
+      "transliteration": "Haddímum me-ha'áf lo mepsík",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I’m choking on something, please",
+      "hebrew": "אני נחנק ממשהו, בבקשה",
+      "transliteration": "Ani nechánek mimeshehu, bevakashá",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I have severe pain in my ear",
+      "hebrew": "כואב לי מאוד באוזן",
+      "transliteration": "Kóev li me'od ba'ózen",
+      "category": "Emergency & Health",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I breathe, then continue anyway.",
+      "hebrew": "אני נושם, ואז ממשיך בכל מקרה.",
+      "transliteration": "ani NOSHEM, ve'AZ MEMSHICH bechol MIKRE",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I return to the task, gently.",
+      "hebrew": "אני חוזר למשימה, בעדינות.",
+      "transliteration": "ani CHOZER laMISHIMA, be'DADINUT",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Today, I finish the thought.",
+      "hebrew": "היום אני מסיים את המחשבה.",
+      "transliteration": "hayom ani MESAYEM et haMACHSHAVA",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "No drama, just one more step.",
+      "hebrew": "בלי דרמה, רק עוד צעד אחד.",
+      "transliteration": "bli DRAMA, rak od TZEED ECHAD",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I will learn it the hard way.",
+      "hebrew": "אני אלמד את זה בדרך הקשה.",
+      "transliteration": "ani ELMED et zeh beDERECH haKASHA",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I do it again, slower if needed.",
+      "hebrew": "אני עושה את זה שוב, לאט יותר אם צריך.",
+      "transliteration": "ani OSEH et zeh SHUV, lat YOTER im TACHO",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I train consistency, not perfection.",
+      "hebrew": "אני מאמן עקביות, לא שלמות.",
+      "transliteration": "ani MEMAN et KEVIVIYUT, lo SHELEIMUT",
+      "category": "Perseverance",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Write one strange sentence, then keep going",
+      "hebrew": "כתוב משפט אחד מוזר, ואז תמשיך",
+      "transliteration": "KHTOV MISHpat ECHAD MOZER, VEaz tamsich",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Change the setting, same characters",
+      "hebrew": "תשנה את המקום, אותם אנשים נשארים",
+      "transliteration": "TASHNE ET HAMAKOM, OTAM ANASHIM YESHAREMIM",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Turn a question into a sketch",
+      "hebrew": "הפוך שאלה לסקיצה קצרה",
+      "transliteration": "HAPOCH SHEELA LESKETZA KATZA",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Invent a tiny challenge for today",
+      "hebrew": "תמציא אתגר קטן להיום",
+      "transliteration": "TAMTZI ETGAR KATAN LEHAYOM",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Speak the idea, then write it",
+      "hebrew": "תגיד את הרעיון, ואז תכתוב אותו",
+      "transliteration": "TAGID ET HAREYON, VEaz TIKHTOV OTO",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Switch tools, not your goal",
+      "hebrew": "תחליף כלים, לא את המטרה",
+      "transliteration": "TACHALIF KELEIM, LO ET HAMATARA",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Make a collage from memories",
+      "hebrew": "תכין קולאז' מזיכרונות",
+      "transliteration": "TAKHIN KOLOG' MIZIKRONOT",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I brought a sweet surprise for dessert",
+      "hebrew": "הבאתי הפתעה מתוקה לקינוח",
+      "transliteration": "hevi'ti hap'taa metukah la'kini'ach",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Let s make a birthday wish together",
+      "hebrew": "בואו נעשה משאלת יום הולדת יחד",
+      "transliteration": "bo'u na'aseh me'shalat yom holde'tet yaḥad",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Can I grab you a plate, please",
+      "hebrew": "אפשר לקחת לך צלחת, בבקשה",
+      "transliteration": "efshar ḥet leḵa tslaḥat, bevakashah",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Where should we put the gift bags",
+      "hebrew": "איפה לשים את שקיות המתנה",
+      "transliteration": "eifo le'sh im et s'qiyot ha'me'tanah",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "This smells amazing, what s cooking",
+      "hebrew": "איזה ריח מדהים, מה מכינים",
+      "transliteration": "eizeh re'ach mida'em, ma mekha'ḥim",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I m here, should we start mingling",
+      "hebrew": "אני כאן, מתחילים להסתובב ולדבר",
+      "transliteration": "ani ka'an, mitḥilīm lehis'to'vev vel'daber",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Who wants to cut the cake first",
+      "hebrew": "מי רוצה לחתוך את העוגה קודם",
+      "transliteration": "mi rotzeh leḥtokh et ha'ugah ko'dem",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Use Hebrew for one real message.",
+      "hebrew": "תכתבו הודעה אחת אמיתית בעברית.",
+      "transliteration": "tekhtvu HOD-a-CHA ACHAT a-mi-tit BE-iv-rit",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Put Hebrew on your daily commute.",
+      "hebrew": "בדרך לעבודה תנו למילים לזרום בעברית.",
+      "transliteration": "ba-DERECH la-AVO-DA tnu la-MI-lim le-ZOR-om be-iv-rit",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Celebrate progress, not perfection, today.",
+      "hebrew": "תשמחו על התקדמות, לא על שלמות.",
+      "transliteration": "tesh-ME-CHU al ha-TKaD-MUT, lo al SHE-leMUT",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Ask one simple question in Hebrew.",
+      "hebrew": "תשאל שאלה אחת פשוטה בעברית.",
+      "transliteration": "tesh-A L SHE-e-la ACHAT pesh-TA be-iv-rit",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "When you freeze, start with I am.",
+      "hebrew": "כשאתם נתקעים, התחילו במילים אני.",
+      "transliteration": "she-ATEM neTka-IM, heth-chi-LU be-MI-lim a-NA",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Say it fast, then check calmly.",
+      "hebrew": "תגידו מהר, ואז תבדקו בשלווה.",
+      "transliteration": "te-GID-u ME-HEr, a-ZA tEV-DE-ku bish-LO-va",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Learn one verb you actually use.",
+      "hebrew": "בחרו פועל אחד שאתם באמת משתמשים בו.",
+      "transliteration": "be-HAR-u PO-el ACHAT she-ATEM a-VAM me-SHA-ME-SHIM BO",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I’m here, fully, with you.",
+      "hebrew": "אני כאן, במלוא הלב, איתך.",
+      "transliteration": "Ani kaAN, beMLO uk haLEV, ITKHA.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Your love gives me courage.",
+      "hebrew": "האהבה שלך נותנת לי אומץ.",
+      "transliteration": "Ha ahAVA shelkha NOtNET li OMETS.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Hold my hand, let’s breathe.",
+      "hebrew": "תן לי יד, בוא ננשום.",
+      "transliteration": "Ten li yad, BO neNESOM.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I love the way you forgive.",
+      "hebrew": "אני אוהב את הדרך שבה את סולחת.",
+      "transliteration": "Ani oHEV et haDERekh sheBHA at SOleCHET.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Tell me what’s heavy, softly.",
+      "hebrew": "תגיד לי מה כבד על הלב, בעדינות.",
+      "transliteration": "TeGID li mah KAVED al haLEV, beADeNUT.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "Let’s make room for joy.",
+      "hebrew": "בוא נכניס שמחה, בלי לחץ.",
+      "transliteration": "Bo neKhnIS siMkHA, beLI laTETS.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I’m proud of us, today.",
+      "hebrew": "אני גאה בנו, היום.",
+      "transliteration": "Ani GA’eh baNU, haYOM.",
+      "category": "Love",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I pick one outcome, then start.",
+      "hebrew": "אני בוחר תוצאה אחת, ואז מתחיל.",
+      "transliteration": "Ani BOCHER TEU-CAH ACHAT, VEAZ ME-THIL.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "My purpose guides how I spend today.",
+      "hebrew": "המטרה שלי מנחה איך אני מבלה היום.",
+      "transliteration": "Ha-MA-Ta SHE-LI ME-NHAAH EICH A-NI ME-BA-LEH HA-YOM.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I ask, what does progress look like?",
+      "hebrew": "אני שואל, איך נראה התקדמות?",
+      "transliteration": "Ani SHO-EL, EICH NIE-MA HET-KDA-MUT?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I choose values, not random tasks.",
+      "hebrew": "אני בוחר ערכים, לא משימות אקראיות.",
+      "transliteration": "Ani BO-CHER A-RA-KIM, LO ME-SHI-VO-T A-KRA-IO-T.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "One clear mission, no wandering.",
+      "hebrew": "משימה אחת ברורה, בלי להתפזר.",
+      "transliteration": "Me-SHI-VA ACHAT BE-RU-RA, BLI LE-THA-PZER.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I commit in small, repeatable steps.",
+      "hebrew": "אני מתחייב בצעדים קטנים וחוזרים.",
+      "transliteration": "Ani MIT-HA-AYEV BETSAA-DIM KET-NA-IM U-CHO-ZE-RIM.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
+    },
+    {
+      "english": "I protect my focus when it gets loud.",
+      "hebrew": "אני שומר על הריכוז כשזה נהיה רועש.",
+      "transliteration": "Ani SHO-MER AL HA-KI-ZOZ KE-SHE ZE NI-HYEH RO-E-SH.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T14:49:09.573457"
     }
   ],
-  "last_updated": "2027-01-01T16:03:03.246864"
+  "last_updated": "2027-01-02T14:49:09.573457"
 }

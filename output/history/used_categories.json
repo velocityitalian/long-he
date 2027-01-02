@@ -1831,7 +1831,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2027-01-01"
+    },
+    {
+      "category": "Public Transportation",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Creativity",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Motivation",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Love",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-02"
     }
   ],
-  "last_updated": "2027-01-01T16:03:03.290657"
+  "last_updated": "2027-01-02T14:49:09.635546"
 }
